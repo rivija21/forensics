@@ -1,0 +1,44 @@
+# OS metadata clutter (macOS, Windows, Linux)
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Sensitive / Bulk forensic data (NEVER commit)
+data/private/
+data/external/
+.env
+*.log
+
+# Heavy forensic captures & images (use data/private/ or external storage)
+*.pcap
+*.pcapng
+*.dd
+*.img
+*.e01
+*.raw
+*.vmem
+*.dmp
+*.mem
+*.dmg
+*.sqlite
+*.db

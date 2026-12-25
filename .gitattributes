@@ -1,0 +1,27 @@
+# Enforce LF line endings for all text/source files across macOS, Linux, and Windows
+* text=auto eol=lf
+
+# Explicitly mark forensic test fixtures and binaries as non-text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.heic binary
+*.docx binary
+*.pptx binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.mp4 binary
+*.exe binary
+*.dmg binary
+*.pyc binary
+*.stl binary
+*.lnk binary
+*.pcap binary
+*.pcapng binary
+*.sqlite binary
+*.db binary
+*.raw binary
+*.img binary
+*.dd binary
