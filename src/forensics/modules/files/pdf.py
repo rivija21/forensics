@@ -278,6 +278,21 @@ def analyze_pdf(file_path: str | Path) -> AuditReport:
         )
 
     reader = PdfReader(path)
+    if reader.is_encrypted: #encryption exception
+        try:
+            reader.decrypt("")
+        except Exception:
+            report.findings.append(
+                Finding(
+                    module="files.pdf",
+                    artifact_type="pdf.security.encrypted",
+                    value=True,
+                    severity=Severity.INFO,
+                    source_location="file trailer /Encrypt",
+                    notes="PDF is encrypted and cannot be parsed without a password.",
+                )
+            )
+            return report
 
     # Layer 1: /Info Dictionary
     if reader.metadata:

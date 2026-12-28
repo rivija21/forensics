@@ -29,6 +29,11 @@ data/external/
 .env
 *.log
 
+# Allow documentation inside data/external/ while keeping bulk files ignored
+!data/external/README.md
+!data/external/manifest.json
+
+
 # Heavy forensic captures & images (use data/private/ or external storage)
 *.pcap
 *.pcapng
