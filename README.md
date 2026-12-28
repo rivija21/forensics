@@ -1,6 +1,8 @@
 # forensic-audit
 
-A modular digital forensics toolkit and empirical study examining unintentional metadata, structural residuals, and passive information leakage across five domains:
+The project is inspired by a personal situation I was in with a particular grading system that I came by. It really taught me how dangerous our day to day decisions and material/ media we link with them can be at times. The final deliverable is exposing these footprints and being pedagogical about how careful we must be with our digital media. 
+
+A modular digital forensics toolkit and empirical study on metadata that we humans are usually unaware of or are usually careless about,
 
 1. **Static Files:** PDF, PNG, JPG, HEIC, DOCX, PPTX, ZIP, TAR, GZ, MP4, EXE, DMG, PYC, STEP, STL, LNK
 2. **Passive Web & Browser:** HTTP headers, DNS records, TLS/CT logs, browser-to-site leakage, cookies, SQLite caches
