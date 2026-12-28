@@ -1,0 +1,137 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (ForensicLab\055Test)
+/Author (testuser)
+/Creator (SyntheticAuthor 2\0564)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Metadata 5 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F2 7 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Annots [ 8 0 R 9 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Type /Metadata
+/Subtype /XML
+/Length 1288
+>>
+stream
+<?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <rdf:Description rdf:about=""
+        xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+        xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+        xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+        xmp:CreatorTool="SyntheticAuthor 2.4 (Linux)">
+      <xmpMM:DocumentID>xmp.did:11111111-2222-3333-4444-555555555555</xmpMM:DocumentID>
+      <xmpMM:InstanceID>xmp.iid:aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee</xmpMM:InstanceID>
+      <xmpMM:History>
+        <rdf:Seq>
+          <rdf:li stEvt:action="created"
+                  stEvt:when="2026-01-01T10:00:00Z"
+                  stEvt:softwareAgent="SyntheticAuthor 2.4"
+                  stEvt:instanceID="xmp.iid:00000000-0000-0000-0000-000000000001"/>
+          <rdf:li rdf:parseType="Resource">
+            <stEvt:action>saved</stEvt:action>
+            <stEvt:when>2026-01-02T14:30:00+00:00</stEvt:when>
+            <stEvt:softwareAgent="SyntheticEditor 1.1</stEvt:softwareAgent>
+            <stEvt:changed>/metadata</stEvt:changed>
+          </rdf:li>
+        </rdf:Seq>
+      </xmpMM:History>
+    </rdf:Description>
+  </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>
+endstream
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/BaseFont /ABCDEF+Calibri-Bold
+>>
+endobj
+8 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 50 700 200 720 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057example\056org\057forensic\055test)
+>>
+/P 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 50 660 200 680 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072testuser\100example\056invalid)
+>>
+/P 4 0 R
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000121 00000 n 
+0000000180 00000 n 
+0000000245 00000 n 
+0000000395 00000 n 
+0000001765 00000 n 
+0000001835 00000 n 
+0000001918 00000 n 
+0000002109 00000 n 
+trailer
+<<
+/Size 10
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+2289
+%%EOF
